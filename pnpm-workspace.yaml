@@ -9,6 +9,7 @@ minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
   - picomatch@2.3.2
   - fast-uri@3.1.9
+  - minimatch@11.0.10
 overrides:
   # node-pre-gyp is only used by @vercel/nft to locate binaries, not install them.
   "@mapbox/node-pre-gyp@2.0.3>tar": "-"
