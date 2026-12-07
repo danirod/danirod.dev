@@ -12,10 +12,10 @@
   },
   "devDependencies": {
     "@iconify-json/simple-line-icons": "^1.2.1",
-    "@nuxt/fonts": "^1.2.1",
+    "@nuxt/fonts": "^1.2.2",
     "@nuxt/image": "^2.2.1",
     "@nuxtjs/i18n": "^10.7.0",
-    "@nuxtjs/plausible": "^4.1.0",
+    "@nuxtjs/plausible": "^5.0.0",
     "@nuxtjs/robots": "^7.1.0",
     "@plausible-analytics/tracker": "^0.4.7",
     "@unocss/nuxt": "^66.13.0",
