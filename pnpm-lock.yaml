@@ -1969,8 +1969,8 @@ packages:
     peerDependencies:
       webpack: ^5.94.0
 
-  '@vercel/nft@1.11.20':
-    resolution: {integrity: sha512-3Mab+fzJNKt+a4qwEYLDHasoAmjien7FlOKAIoDA9ZgJkTKc126jb9GXDQqtnVsDBS/34ZSqLRw00f0Vspb/tw==}
+  '@vercel/nft@1.11.22':
+    resolution: {integrity: sha512-dq1LzcwXr7W9r8JRRf+3lbsmo4MIH7BbHZd0iI89kqrYaDxiwLtPy/zeu14KPxOgCM6NY4BASle1vQ0IvSLlxg==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -2278,8 +2278,8 @@ packages:
   base64-js@1.5.1:
     resolution: {integrity: sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==}
 
-  baseline-browser-mapping@2.11.42:
-    resolution: {integrity: sha512-zZavzWoNo65+3gcv5AQetEgQ86Rbsge3QPe3wjQFjl1D4/mYzqreOR6DkE0SMMBqYr95w0mLi+69+V0SSeOStQ==}
+  baseline-browser-mapping@2.11.43:
+    resolution: {integrity: sha512-eIcauK+vxL4+QPckplIkzxBlJtVec3UlcoOQJIDr43rq+SmUTdfw/qzGx7MqjBYoE5VbwyZU4QYP7qlm9wI+9w==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -2289,8 +2289,8 @@ packages:
   birpc@2.9.0:
     resolution: {integrity: sha512-KrayHS5pBi69Xi9JmvoqrIgYGDkD6mcSe/i6YKi3w5kekCLzrX4+nawcXqrj2tIp50Kw/mT/s3p+GVK0A0sKxw==}
 
-  brace-expansion@5.1.2:
-    resolution: {integrity: sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw==}
+  brace-expansion@5.1.4:
+    resolution: {integrity: sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==}
     engines: {node: 20 || >=22}
 
   braces@3.0.3:
@@ -2335,8 +2335,8 @@ packages:
   caniuse-api@4.0.0:
     resolution: {integrity: sha512-B0hQ1OLyJuHTQSOWXvwibWqM6DCoqJdvBA6X1S/53bd4XU7LJ1yurIPlrsouol3mw1jh9pGI4ivubSpmJeIqCA==}
 
-  caniuse-lite@1.0.30001830:
-    resolution: {integrity: sha512-0TFl6VuW52V0JxUPXnqjNNxZ9I8bAH9to34KYZZBUWe/5yD+YBWda/mBXxlwnLLHm5LSoGyyo2KeuNheSJXywA==}
+  caniuse-lite@1.0.30001832:
+    resolution: {integrity: sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==}
 
   chokidar@5.0.0:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
@@ -2558,8 +2558,8 @@ packages:
   ee-first@1.1.1:
     resolution: {integrity: sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==}
 
-  electron-to-chromium@1.5.501:
-    resolution: {integrity: sha512-UVcdnFm1UW3UZBBL/Nsi7mLqdxGqUbzW0rO0WsdEqwJr4vnFWrs93MBig2neS0TnQ5MUCwg3y91FhM/+oZE4hg==}
+  electron-to-chromium@1.5.502:
+    resolution: {integrity: sha512-mqv/yBd8LSKEYWH0Nbn4LvRLsb6AKTo/0EaUYQDG8Jv+UF5e94eHNka+gpf8IBQbftXiYe3l/yEn9mBCcN4X5w==}
 
   emoji-regex@10.6.0:
     resolution: {integrity: sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==}
@@ -3186,8 +3186,8 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  minimatch@11.0.10:
-    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+  minimatch@11.0.11:
+    resolution: {integrity: sha512-GGZfWn3zoRfFgA8C/jQuw2NYC9NRF8T9NpQARab2t1QDZg5zTnfOMtq/1RzIVv0/L5AAdtEZOguGVfQYCws6bQ==}
     engines: {node: 20 || >=22}
 
   minimizer-webpack-plugin@5.15.0:
@@ -3645,8 +3645,8 @@ packages:
     resolution: {integrity: sha512-8YxzXvpSvNitephSjF3hUd6xaNJJx8IPXFldxorGn38OqGkRzzSjtzoa2R5BD54jZrZ7kIb3df+oeOzWXEQ+bw==}
     engines: {node: '>=20.0.0'}
 
-  seroval@1.8.6:
-    resolution: {integrity: sha512-3Eo3cKHwpFN79pdFGzs3mCTJqfxfFRsqEQfv0iSywXP1++re8LCJqMdlmg5NYLQudyRhQwnPCx8guSRCQUci7g==}
+  seroval@1.9.0:
+    resolution: {integrity: sha512-i/AC8EzI3LzDwAsFSZagNXviWzaOu3WXm9s740209cC1QMURLgfu0FCDhzgY2M6IExuMgjBJJDvd9IxLL5BSiA==}
     engines: {node: '>=20'}
 
   serve-placeholder@2.0.2:
@@ -4237,8 +4237,8 @@ packages:
     resolution: {integrity: sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
-  yargs@18.2.0:
-    resolution: {integrity: sha512-9OpKOLeaoNFecEp7P6iYbzze/5CqWoH7N3SMs/6y1XF4nMvFMspEGZzJ6uFi9MmQwXhyzqYoSEKO3tvA3Z/o2w==}
+  yargs@18.2.1:
+    resolution: {integrity: sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
   youch-core@0.3.3:
@@ -5241,7 +5241,7 @@ snapshots:
       pkg-types: 2.4.0
       postcss: 8.5.34
       rolldown-string: 0.3.1(rolldown@1.3.4)
-      seroval: 1.8.6
+      seroval: 1.9.0
       std-env: 4.3.0
       tinyglobby: 0.2.17
       ufo: 1.6.4
@@ -6130,7 +6130,7 @@ snapshots:
       - unloader
       - vite
 
-  '@vercel/nft@1.11.20(rollup@4.70.0)(supports-color@10.2.2)':
+  '@vercel/nft@1.11.22(rollup@4.70.0)(supports-color@10.2.2)':
     dependencies:
       '@mapbox/node-pre-gyp': 2.0.3(supports-color@10.2.2)
       '@rollup/pluginutils': 5.6.0(rollup@4.70.0)
@@ -6463,7 +6463,7 @@ snapshots:
   autoprefixer@10.7.1(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.6
-      caniuse-lite: 1.0.30001830
+      caniuse-lite: 1.0.30001832
       fraction.js: 5.3.4
       picocolors: 1.1.1
       postcss: 8.5.34
@@ -6520,7 +6520,7 @@ snapshots:
 
   base64-js@1.5.1: {}
 
-  baseline-browser-mapping@2.11.42: {}
+  baseline-browser-mapping@2.11.43: {}
 
   bindings@1.5.0:
     dependencies:
@@ -6528,7 +6528,7 @@ snapshots:
 
   birpc@2.9.0: {}
 
-  brace-expansion@5.1.2:
+  brace-expansion@5.1.4:
     dependencies:
       balanced-match: 4.0.4
 
@@ -6538,9 +6538,9 @@ snapshots:
 
   browserslist@4.29.6:
     dependencies:
-      baseline-browser-mapping: 2.11.42
-      caniuse-lite: 1.0.30001830
-      electron-to-chromium: 1.5.501
+      baseline-browser-mapping: 2.11.43
+      caniuse-lite: 1.0.30001832
+      electron-to-chromium: 1.5.502
       node-releases: 2.0.67
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
@@ -6584,9 +6584,9 @@ snapshots:
   caniuse-api@4.0.0:
     dependencies:
       browserslist: 4.29.6
-      caniuse-lite: 1.0.30001830
+      caniuse-lite: 1.0.30001832
 
-  caniuse-lite@1.0.30001830: {}
+  caniuse-lite@1.0.30001832: {}
 
   chokidar@5.0.0:
     dependencies:
@@ -6752,7 +6752,7 @@ snapshots:
 
   ee-first@1.1.1: {}
 
-  electron-to-chromium@1.5.501: {}
+  electron-to-chromium@1.5.502: {}
 
   emoji-regex@10.6.0: {}
 
@@ -7008,7 +7008,7 @@ snapshots:
 
   glob@14.0.8:
     dependencies:
-      minimatch: 11.0.10
+      minimatch: 11.0.11
       minipass: 7.1.3
       path-scurry: 3.0.3
 
@@ -7377,10 +7377,10 @@ snapshots:
 
   mime@4.1.2: {}
 
-  minimatch@11.0.10:
+  minimatch@11.0.11:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.1.2
+      brace-expansion: 5.1.4
 
   minimizer-webpack-plugin@5.15.0(cssnano@9.9.0(postcss@8.5.34))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)(sharp@0.35.6(@types/node@26.6.11))(webpack@5.113.0(cssnano@9.9.0(postcss@8.5.34))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)(sharp@0.35.6(@types/node@26.6.11))):
     dependencies:
@@ -7435,7 +7435,7 @@ snapshots:
       '@rollup/plugin-node-resolve': 16.0.3(rollup@4.70.0)
       '@rollup/plugin-replace': 6.0.3(rollup@4.70.0)
       '@rollup/plugin-terser': 1.1.0(rollup@4.70.0)
-      '@vercel/nft': 1.11.20(rollup@4.70.0)(supports-color@10.2.2)
+      '@vercel/nft': 1.11.22(rollup@4.70.0)(supports-color@10.2.2)
       archiver: 8.0.0(bare-buffer@3.7.4)
       c12: 3.3.4(magicast@0.5.5)
       chokidar: 5.0.0
@@ -7994,7 +7994,7 @@ snapshots:
 
   readdir-glob@4.0.0:
     dependencies:
-      minimatch: 11.0.10
+      minimatch: 11.0.11
 
   readdirp@5.1.1: {}
 
@@ -8046,7 +8046,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       open: 11.0.4
       picomatch: 4.0.7
-      yargs: 18.2.0
+      yargs: 18.2.1
     optionalDependencies:
       rolldown: 1.3.4
       rollup: 4.70.0
@@ -8130,7 +8130,7 @@ snapshots:
 
   serialize-javascript@7.1.5: {}
 
-  seroval@1.8.6: {}
+  seroval@1.9.0: {}
 
   serve-placeholder@2.0.2:
     dependencies:
@@ -8719,7 +8719,7 @@ snapshots:
 
   yargs-parser@22.0.0: {}
 
-  yargs@18.2.0:
+  yargs@18.2.1:
     dependencies:
       cliui: 9.0.1
       escalade: 3.2.0
