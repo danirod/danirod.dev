@@ -27,7 +27,7 @@
     "vue-router": "^5.6.1"
   },
   "dependencies": {
-    "form-data": "^4.0.6",
-    "mailgun.js": "^14.1.1"
+    "form-data": "^4.0.7",
+    "mailgun.js": "^14.1.2"
   }
 }
