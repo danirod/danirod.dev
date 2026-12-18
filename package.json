@@ -16,7 +16,7 @@
     "@nuxt/image": "^2.2.1",
     "@nuxtjs/i18n": "^10.8.0",
     "@nuxtjs/plausible": "^5.0.0",
-    "@nuxtjs/robots": "^7.1.0",
+    "@nuxtjs/robots": "^7.3.0",
     "@plausible-analytics/tracker": "^0.4.7",
     "@unocss/nuxt": "^66.14.0",
     "@unocss/postcss": "^66.14.0",
@@ -24,7 +24,7 @@
     "prettier": "^3.10.2",
     "unocss": "66.14.0",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.7.0"
   },
   "dependencies": {
     "form-data": "^4.0.7",
