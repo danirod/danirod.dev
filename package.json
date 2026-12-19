@@ -24,7 +24,7 @@
     "prettier": "^3.10.2",
     "unocss": "66.14.0",
     "vue": "^3.5.47",
-    "vue-router": "^5.7.0"
+    "vue-router": "^5.7.1"
   },
   "dependencies": {
     "form-data": "^4.0.7",
