@@ -21,7 +21,7 @@
     "@unocss/nuxt": "^66.14.0",
     "@unocss/postcss": "^66.14.0",
     "nuxt": "^4.7.1",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "unocss": "66.14.0",
     "vue": "^3.5.47",
     "vue-router": "^5.7.1"
