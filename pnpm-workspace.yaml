@@ -12,7 +12,6 @@ minimumReleaseAgeExclude:
   - node-forge@1.5.0
   - "@isaacs/nonrecursive-glob-match@1.1.13"
   - glob@15.0.14
-  - minimatch@11.0.26
 overrides:
   "@vercel/nft@1.11.23>glob": 15.0.14
   # node-pre-gyp is only used by @vercel/nft to locate binaries, not install them.
